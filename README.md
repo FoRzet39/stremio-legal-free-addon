@@ -1,0 +1,1 @@
+# stremio-legal-free-addon
