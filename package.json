@@ -1,0 +1,8 @@
+{
+  "name": "stremio-legal-free-addon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stremio add-on for openly licensed and public-domain films from Internet Archive",
+  "scripts": { "start": "node src/server.js" },
+  "engines": { "node": ">=18" }
+}
